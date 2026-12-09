@@ -402,18 +402,6 @@
       .pillar--split { display: flex; }
       .pillar--split .shot { margin: -6px -6px 24px; }
     }
-    /* Story Studio parked (pillar--soon) */
-    .pillar--soon, .pillar--soon:hover { cursor: default; background: var(--glass); }
-    .pillar--soon > * { filter: grayscale(1); opacity: 0.45; }
-    .pillar--soon > .open { filter: none; opacity: 1; }
-    .pillar--soon:hover { transform: none; border-color: var(--line); }
-    .pillar--soon:hover::before { opacity: 0; }
-    .pillar--soon:hover::after { opacity: 0.35; }
-    .pillar--soon:hover .shot img { transform: none; }
-    .pillar--soon .soon {
-      padding: 6px 14px; border-radius: 999px; border: 1px solid var(--line);
-      font-size: 0.82rem; font-weight: 600; color: var(--ink-3); background: rgba(255,255,255,0.03);
-    }
   </style>
 </head>
 <body>
@@ -478,14 +466,14 @@
         <ul class="tags"><li>Self-Service</li><li>Risk Assessment</li><li>PDF by Email</li></ul>
         <span class="open"><span class="arrow"><svg stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75"/></svg></span>Open<span class="host">saleshub.corp.adobe.com/tra</span></span>
       </a>
-      <div class="pillar pillar--split pillar--soon reveal" style="--i:8" aria-disabled="true">
+      <a href="https://saleshub.corp.adobe.com/story/" class="pillar pillar--split reveal" style="--i:8">
         <figure class="shot shot--art"><img src="shot-story.webp" alt="Experience Story Studio: storyboard review and an animated customer experience story" width="1200" height="675" decoding="async" /></figure>
         <h2>Experience Story Studio</h2>
         <p>Turn a brief into an animated, on-brand customer experience story: AI storyboard, scene-by-scene build, review loop, then share it or export it as PDF.</p>
         <ul class="tags"><li>Storyboards</li><li>Animated Stories</li><li>Customer Branding</li></ul>
         <p class="credit">Based on the <strong>Experience Story Builder</strong> plugin for GitHub Copilot</p>
-        <span class="open"><span class="soon">Coming soon</span></span>
-      </div>
+        <span class="open"><span class="arrow"><svg stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75"/></svg></span>Open<span class="host">saleshub.corp.adobe.com/story</span></span>
+      </a>
     </section>
   </main>
 
